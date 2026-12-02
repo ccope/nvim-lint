@@ -12,7 +12,6 @@ return {
   cmd = "rumdl",
   args = { "check", "--stdin-filename", get_file_name, "--output", "json", "-" },
   stdin = true,
-  stream = "stderr",
   ignore_exitcode = true,
   parser = function(output)
     local decoded = vim.json.decode(output)
